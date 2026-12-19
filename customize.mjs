@@ -54,6 +54,12 @@ const NEW_WORKS_LIST = `<ul class="works__list">
                   <span data-title>QuinPDF</span> — <span data-subtitle>Browser-native PDF toolkit</span>
                 </a>
               </li>
+              <li data-work data-category="web" data-case="heron">
+                <a href="/work/heron">
+                  <img src="/projects/heron.jpg" alt="Heron AI" width="1200" height="675" />
+                  <span data-title>Heron AI</span> — <span data-subtitle>AI agent for CAD &amp; BIM tools</span>
+                </a>
+              </li>
             </ul>`;
 
 const NEW_CASE_PANEL = `<section class="case" id="case" aria-label="Case">
@@ -202,6 +208,30 @@ const NEW_CASE_PANEL = `<section class="case" id="case" aria-label="Case">
             <li data-span="full" data-aspect="1.778" data-full="/projects/quinpdf-section-2.webp"><img src="/projects/quinpdf-section-2.webp" alt="QuinPDF Organize and Manage PDFs grid" loading="lazy" decoding="async" /></li>
           </ul>
         </article>
+        <article class="case__entry" data-case="heron" data-title="Heron AI, AI agent for CAD &amp; BIM tools — Brian Fajardo" hidden>
+          <div class="case__text">
+            <h2 class="case__title film-title"><span data-goo>Heron AI</span></h2>
+            <p class="case__headline" data-case-fade><span class="case__dim">An AI agent that works</span> inside your design tools.</p>
+            <div class="case__outro">
+              <p class="case__about" data-case-fade>An architectural web experience for Heron AI featuring a wireframe elevation preloader, interactive CAD crosshair canvas, drafting-grid layouts, and scroll-driven model intelligence showcases.</p>
+              <dl class="case__facts" data-case-fade>
+                <div><dt>Year</dt><dd>2026</dd></div>
+                <div><dt>Client</dt><dd>Heron AI</dd></div>
+                <div><dt>Work</dt><dd>Interactive AI product site</dd></div>
+                <div><dt>Role</dt><dd>UI/UX implementation, motion choreography, front-end build</dd></div>
+                <div><dt>Studio</dt><dd>Brian Fajardo</dd></div>
+                <div><dt>Site</dt><dd><a href="https://hero-homein.netlify.app/" target="_blank" rel="noopener noreferrer">hero-homein.netlify.app<span aria-hidden="true"> ↗</span></a></dd></div>
+              </dl>
+            </div>
+          </div>
+          <ul class="case__media" aria-label="Pictures of Heron AI">
+            <li data-span="full" data-aspect="1.778" data-full="/projects/heron.jpg"><img src="/projects/heron.jpg" alt="Heron AI architectural elevation hero" loading="lazy" decoding="async" /></li>
+            <li data-span="full" data-aspect="1.778" data-full="/projects/heron-frame.webp"><img src="/projects/heron-frame.webp" alt="Heron AI problem breakdown and four-column wireframe grid" loading="lazy" decoding="async" /></li>
+            <li data-span="full" data-aspect="1.778" data-full="/projects/heron-detail-1.webp"><img src="/projects/heron-detail-1.webp" alt="Heron AI native model intelligence and architectural floor plan" loading="lazy" decoding="async" /></li>
+            <li data-span="full" data-aspect="1.778" data-full="/projects/heron-detail-2.webp"><img src="/projects/heron-detail-2.webp" alt="Heron AI platform chat widget and dashboard showcase" loading="lazy" decoding="async" /></li>
+            <li data-span="full" data-aspect="1.778" data-full="/projects/heron-section-2.webp"><img src="/projects/heron-section-2.webp" alt="Heron AI use cases for architects and BIM teams" loading="lazy" decoding="async" /></li>
+          </ul>
+        </article>
         </div>
       </section>`;
 
@@ -231,6 +261,7 @@ const CASE_ROUTES = [
   { slug: 'efferd', title: 'Efferd, Digital growth platform — Brian Fajardo' },
   { slug: 'nura', title: 'Nura Health, Precision longevity — Brian Fajardo' },
   { slug: 'quinpdf', title: 'QuinPDF, Browser-native PDF toolkit — Brian Fajardo' },
+  { slug: 'heron', title: 'Heron AI, AI agent for CAD & BIM tools — Brian Fajardo' },
 ];
 
 const HTML_FILES = [
